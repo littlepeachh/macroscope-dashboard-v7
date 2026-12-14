@@ -43,7 +43,7 @@
       "status": "ok"
     },
     "market.csv": {
-      "rows": 34351,
+      "rows": 34354,
       "columns": [
         "trade_date",
         "symbol",
